@@ -1,0 +1,80 @@
+/* ===== App container ===== */
+.app-container {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* ===== Landing page with background image (Task 3) ===== */
+.landing-page {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* The background image for the Paradise Nursery landing page. */
+.background-image {
+  position: absolute;
+  inset: 0;
+  background: url('https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?w=1600&q=80')
+    no-repeat center center;
+  background-size: cover;
+  filter: brightness(0.7);
+  z-index: 0;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+  padding: 0 8%;
+  color: #fff;
+}
+
+.landing_content {
+  max-width: 480px;
+}
+
+.landing_content h1 {
+  font-size: 3.2rem;
+  margin-bottom: 18px;
+}
+
+.divider {
+  width: 120px;
+  height: 3px;
+  background: #4caf50;
+  margin-bottom: 18px;
+}
+
+.landing_content p {
+  font-size: 1.4rem;
+  margin-bottom: 28px;
+}
+
+.get-started-button {
+  padding: 14px 40px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #fff;
+  background: #4caf50;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.get-started-button:hover {
+  background: #388e3c;
+}
+
+/* About Us card on the landing page */
+.aboutus_container {
+  max-width: 420px;
+  background: rgba(0, 0, 0, 0.45);
+  padding: 26px;
+  border-radius: 10px;
+}
